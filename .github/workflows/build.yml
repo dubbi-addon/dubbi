@@ -1,0 +1,16 @@
+name: build-catalogs
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cat gen/gen/*.py > gen.py && python3 gen.py
+      - run: |
+          git config user.email "dubbi-addon@users.noreply.github.com"
+          git config user.name "dubbi-addon"
+          git add catalog
+          git commit -m "build catalogs" || echo nothing-to-commit
+          git push
