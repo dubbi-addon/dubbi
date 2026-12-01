@@ -1,0 +1,29 @@
+{
+ "id": "community.dubbi.hebrew",
+ "version": "1.0.0",
+ "name": "dubbi",
+ "description": "סרטים וסדרות מדובבים לעברית. רשימה נבנית מוויקי הדיבובים הבינלאומי. תכני הקטלוג בלבד - הניגון דרך מקורות הסטרימינג שכבר מותקנים אצלך.",
+ "logo": "",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "dubbi-movies",
+   "name": "מדובב בעברית"
+  },
+  {
+   "type": "series",
+   "id": "dubbi-series",
+   "name": "מדובב בעברית"
+  }
+ ]
+}
